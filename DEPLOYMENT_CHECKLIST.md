@@ -33,7 +33,7 @@
 - [ ] Use `https://oltiplay.com/privacy.html` as the App Store Privacy Policy URL.
 - [ ] Use `https://oltiplay.com/support.html` as the App Store Support URL.
 - [ ] Confirm both pages are publicly accessible without login.
-- [ ] Confirm both pages include `support@oltiplay.com`.
+- [ ] Confirm both pages include `oltiplay@163.com`.
 - [ ] Confirm Privacy Policy content matches the app's actual data practices before submission.
 
 ## Final Testing Checklist
